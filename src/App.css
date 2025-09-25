@@ -1,0 +1,172 @@
+body {
+  color: #ededed;
+  background: rgb(254, 254, 255);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+h1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 3rem;
+  height: 100px;
+  color: rgb(255, 25, 77);
+  background-color: rgb(242, 242, 242);
+}
+
+.logo {
+  width: 50px;
+  border-radius: 0.75rem;
+  margin-right: 1rem;
+}
+
+.h,
+.inputs {
+  text-align: center;
+}
+
+.inputs {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.in {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: rgb(255, 25, 77);
+  height: 60px;
+}
+
+.opt {
+  border-radius: 0.75rem;
+}
+
+.opt:hover {
+  cursor: pointer;
+}
+
+input {
+  padding: 0.5rem;
+  border-radius: 0.75rem;
+  border: 1px solid;
+}
+
+input:hover {
+  cursor: pointer;
+}
+
+input:focus {
+  outline: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.cards {
+  background: linear-gradient(to bottom, rgb(255, 227, 233), rgb(255, 25, 77));
+  padding: 2rem;
+}
+
+.card {
+  color: rgb(0, 0, 0);
+  border: 1px solid white;
+  border-radius: 0.75rem;
+  background: linear-gradient(to right, rgb(239, 239, 239), rgb(151, 151, 151));
+  margin-bottom: 1.5rem;
+  display: flex;
+  max-height: 275px;
+}
+
+.card-img {
+  width: 400px;
+  height: 100%;
+  border-radius: 0.7rem 0 0 0.7rem;
+  object-fit: cover;
+}
+
+.cnt {
+  margin-left: 2rem;
+  line-height: 3;
+}
+
+button {
+  font-size: 1rem;
+  padding: 0.6rem 0.9rem;
+  background-color: rgb(255, 23, 77);
+  border-radius: 0.75rem;
+  color: white;
+  border: none;
+}
+
+.det-btn:hover {
+  transform: translateX(4px);
+  background-color: rgb(167, 20, 54);
+  cursor: pointer;
+}
+
+.apartment-detail {
+  color: black;
+  height: 100vh;
+  text-align: center;
+  background-color: rgb(255, 255, 255);
+  border: 2px solid;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  font-size: 1.25rem;
+  line-height: 3;
+}
+
+.div {
+  padding: 1rem;
+  border: 5px double rgb(255, 25, 77);
+  background-color: rgb(255, 255, 255);
+  max-width: 750px;
+}
+
+.apartment-detail img.detail-img {
+  max-width: 500px;
+  width: 90%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.apartment-detail button {
+  padding: 10px 20px;
+  background-color: #ff5a5f;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+}
+
+.apartment-detail button:hover {
+  background-color: #e04848;
+}
+
+.apartment-detail a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.deth {
+  color: rgb(255, 25, 77);
+  font-size: 2.5rem;
+}

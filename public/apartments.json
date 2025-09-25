@@ -1,0 +1,201 @@
+[
+  {
+    "id": 1,
+    "title": "Spacious 2 Bedrooom in Downtown",
+    "description": "Beautiful 2-bedroom apartment with lots of natural light and stunning views of the city.",
+    "image": "https://media.istockphoto.com/id/1357529193/tr/foto%C4%9Fraf/3d-rendering-of-a-cozy-living-room.jpg?s=612x612&w=0&k=20&c=W5EuYKcFLoFQjovElPSLbIcycpbyJE2h7qfLv8VlTvs=",
+    "price": "100",
+    "available": [
+      { "start": "2025-09-25", "end": "2025-09-30" },
+      { "start": "2025-10-05", "end": "2025-10-15" }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Charming Studio in the Taksim",
+    "description": "Cozy studio apartment in a quiet neighborhood, perfect for a single person or couple.",
+    "image": "https://media.istockphoto.com/id/1373329869/tr/foto%C4%9Fraf/modern-living-room-interior-3d-render.jpg?s=612x612&w=0&k=20&c=0-eXt9ktzi2iyYDxPSPjo4XdqWy9raClCdDXhXSpPgw=",
+    "price": "30",
+    "available": [
+      { "start": "2025-09-20", "end": "2025-09-28" },
+      { "start": "2025-10-01", "end": "2025-10-10" }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Tek Odalı",
+    "description": "Cozy studio apartment in a quiet neighborhood, perfect for a single person or couple.",
+    "image": "https://media.istockphoto.com/id/1461079674/tr/foto%C4%9Fraf/luxury-hotel-room.jpg?s=612x612&w=0&k=20&c=3I59ZR-sqvAh1fiWrWXGhpIY5kds78ydUT7sdBEinpo=",
+    "price": "250",
+    "available": [
+      { "start": "2025-10-03", "end": "2025-10-07" },
+      { "start": "2025-10-15", "end": "2025-10-19" }
+    ]
+  },
+  {
+    "id": 4,
+    " title": "Modern 212 Suites in Ataşehir ",
+    "description": "Cozy studio apartment in a quiet neighborhood, perfect for a single person or couple.",
+    "image": "https://media.istockphoto.com/id/1357529184/tr/foto%C4%9Fraf/3d-render-of-a-contemporary-living-room-interior.jpg?s=612x612&w=0&k=20&c=Si8HjwaVJVMrS6F_s3fQMXpJS7BgtVTgMcaqE1Xa4Ck=",
+    "price": "150",
+    "available": [
+      { "start": "2025-10-05", "end": "2025-10-12" },
+      { "start": "2025-10-15", "end": "2025-10-22" }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Cadde Evler",
+    "description": "Cozy studio apartment in a quiet neighborhood, perfect for a single person or couple.",
+    "image": "https://media.istockphoto.com/id/1370825295/tr/foto%C4%9Fraf/modern-hotel-room-with-double-bed-night-tables-tv-set-and-cityscape-from-the-window.jpg?s=612x612&w=0&k=20&c=bJTktO1Zszsb2rHi5ssMnepvQ4dHD5oyaVh437j2mjE=",
+    "price": "50",
+    "available": [
+      { "start": "2025-11-01", "end": "2025-11-08" },
+      { "start": "2025-11-10", "end": "2025-11-18" }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Maya Evler Sahil yolu",
+    "description": "Cozy studio apartment in a quiet neighborhood, perfect for a single person or couple.",
+    "image": "https://media.istockphoto.com/id/1357529933/tr/foto%C4%9Fraf/digitally-generated-image-of-a-fully-furnished-living-room.jpg?s=612x612&w=0&k=20&c=Dlcah4mDOQe4Nh1Au7vfAB_OEdnex0SiUUsr6w-Y_Z4=",
+    "price": "300",
+    "available": [
+      { "start": "2025-12-03", "end": "2025-12-10" },
+      { "start": "2025-12-15", "end": "2025-12-22" }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Atakoy Suites",
+    "description": "Cozy studio apartment in a quiet neighborhood, perfect for a single person or couple.",
+    "image": "https://images.unsplash.com/photo-1560448205-4d9b3e6bb6db?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1740&q=80",
+    "price": "300",
+    "available": [
+      { "start": "2026-02-01", "end": "2026-02-08" },
+      { "start": "2026-02-10", "end": "2026-02-17" }
+    ]
+  },
+  {
+    "id": 8,
+    "title": " Besiktas Manhattan ",
+    "description": "Cozy studio apartment in a quiet neighborhood, perfect for a single person or couple.",
+    "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1770&q=80",
+    "price": "550",
+    "available": [
+      { "start": "2026-04-01", "end": "2026-04-08" },
+      { "start": "2026-04-10", "end": "2026-04-17" }
+    ]
+  },
+
+  {
+    "id": 9,
+    "title": "Kadikoy Loft",
+    "description": "Modern loft with plenty of sunlight, ideal for young professionals.",
+    "image": "https://i.pinimg.com/736x/a8/cd/50/a8cd5012b714660def2acde6cb4c152c.jpg",
+    "price": "250",
+    "available": [
+      { "start": "2025-09-25", "end": "2025-10-01" },
+      { "start": "2025-10-10", "end": "2025-10-15" }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Taksim Penthouse",
+    "description": "Spacious penthouse with stunning city views, great for families.",
+    "image": "https://avatars.mds.yandex.net/i?id=b9239d502ee48df4a6f0f8fb24c4ffa5ce88cc5d-9461051-images-thumbs&n=13",
+    "price": "700",
+    "available": [
+      { "start": "2025-10-05", "end": "2025-10-12" },
+      { "start": "2025-10-20", "end": "2025-10-28" }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Uskudar Garden View",
+    "description": "Quiet apartment overlooking a beautiful garden, perfect for relaxation.",
+    "image": "https://yandex-images.clstorage.net/uUS97k414/c1198ae8wCtt/1e9a7GnfirJvX4F_NSub-U8FtSHoU0VozIBIuTq6pZbP8v-2D3_uVOZO1CyMz7p2NBZ2i0A11PuMT_pTbaUPbeG7npjYuh_WftrB_wV7uiybNKTkSBaUzOmw3eksHDeRSNQ4BR2oqaZCm0HsnN5utjGz1180YzdfyGrJUBljej-HzYq-PR47Ynre4s9mCXjvPpU1NTlmVUm5lJrs7k5XsyoH2BVfGEsGApjx7P2suwTiI2McJFFUe5g6OjDbEohdBk85PmwPCAH5fXO9p1hpXD3FBDY61Per2-drzq-fNqM79Xl2zRoKptN7sf2sn6p1UHJgnqZRRovbqVkDyoMLLGWNCN4sbluw-65xTHUYuQy8tGYVutXli5mlis0t3UTReOepdW4YS_YiWYE93D7KphIj4P8WYlU7e_hagsiBOy31D9suXQ_as0gsQByVSOs877bk9WpEZtkqxxvuvt2HYluG6rb8WenEA-kRzLysqkUAYbF-F1NWmaqq-IPpMPjOhb4p3t282aJpXZHMt3j4De_HNlRLhlVJKWWLzM-PFBM7ZZi2X-ioNGJJgh6eLqrW0AEjLueDpbupq1qBCMNpfUcPq-1PX4tjed9BD2TIiX6f1XXHWATHminUOp2P3JciCaW5hOxKiVbiqFIczA369XBBs3yHINRrCGrpIHlDWU2UbVpdzA95wcneUk2mSLj-jmfXxWql9MuqRnjcbn0EIyiEu3YMavtngIgRLq3fqEbS0mLc5hJFm1kIqMAJsZtcRd-ZLZ0vKpH6zGP-hBtrbL1m5FdKVfcYWBW53u8spcPr5ppkz7p7lCA40HxMfIhEc7GSvUQxttsqeOiCGpF47VeNWLz8PwqASo1R7tebuL79JxT0KLaV68hkSe9tz-ciSudK5x6Ym3bCmWFvzCyLFTPDIY0Xo-Q6iSvrAxoBK55kftktbnw6YdrNsu8Fyutuj5aHNaom1vg7RDnOg",
+    "price": "450",
+    "available": [
+      { "start": "2025-10-15", "end": "2025-10-22" },
+      { "start": "2025-11-01", "end": "2025-11-08" }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Besiktas Sea Breeze",
+    "description": "Cozy apartment with sea breeze and easy access to the ferry.",
+    "image": "https://avatars.mds.yandex.net/i?id=11592906785ede1e800eef7d47631058d19de86b-4571017-images-thumbs&n=13",
+    "price": "600",
+    "available": [
+      { "start": "2025-10-25", "end": "2025-10-30" },
+      { "start": "2025-11-10", "end": "2025-11-20" }
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Sultanahmet Historic",
+    "description": "Charming apartment near historic sites, perfect for tourists.",
+    "image": "https://yandex-images.clstorage.net/uUS97k414/c1198aPJcXsM/8Qu_PUxfS7NKnyWPBSr-nD_1BCVJQlUY2BH4jE6rFZObt9tiyi_OoZZ-dJmoespDBEYGu3BVRP7JX38WPVUqaLT_DphoKj9mfj5USvBeWjg6sRSUOFbGC3tHGt_tHOcRKGUrZi_am2Un62H8CG6rdfK3Au7Gc5X4iQg5AYlDWiylPmqtrp_pkeksgB8EO-vdT1TUpIrWRFkbZXgMDQylocrFa2Wf2voX8lmybLwtu0eRk1K-NRNXiXtquIM6wws9ll3pDj_tKMD4n4NPNTjob-22ttd79AWIenVp_qxvN6OLZbqG38urJOMoAD2_rzlHg2MRLVYgRhj4G9tBCyNLXMXs6909HPqAKM8CPlcbaG7_lvSVmveHyggHKux8bJShyjVLpO8L24WD-0JsP86JdJDTsXxVoUQayBpLw9jTOj1E71hfDEwa0Hr_UTzV-7j_fMRH9wvUFMrLtAmNP68G4GgHahR_-rsX4xhQLm5PiEWTcWAu96Blqwv5O3IqI7qOR_55Lt2cOOBpzlFNB1qZPU9URFWb9mWYWMVpbk2vpVEp9wu07CiZleOLgE78H3iVYFNjL1WihFiaSvnDqBAobRU_aawNX-tQGL0hX0TJir_dh0TkKqcly9v0W65snRbzCJWLVTwqy7azqCAObE0YNhGDwu7mA_XYqnoqoVmgqz3nndmtHh0p0Ck9MO3my7ge7tbHdmjmxGpI9XqPbm_203qk6XV_GKpk4RuCnb3teQSAc5OMp-OFKmhr-xOa0PodtM3qvy-uC4P6rwPs1VmY7u0FNSWp5EU76RW57U99NQP6V0nFvkpLx8EZI_5NjNsnczPg_OehlgqL2ulBW0GbDZTcWv4dvlgDKX1DrSX6-g2P9qVUWdXH2Kv0GOyf_uQhGrWrZA9Zy5fCSGOM_ryItSHSQ6_kIJaa2KnastrQCU6kPcq-_r-KUnqtMRy2O3idzOVWdCn0JUioZAqO0",
+    "price": "400",
+    "available": [
+      { "start": "2025-09-28", "end": "2025-10-04" },
+      { "start": "2025-11-15", "end": "2025-11-25" }
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Levent Business Stay",
+    "description": "Ideal for business travelers, modern and fully equipped.",
+    "image": "https://avatars.mds.yandex.net/i?id=7785c5f907a726b0b9fadd763c596070-5425012-images-thumbs&n=13",
+    "price": "480",
+    "available": [
+      { "start": "2025-10-02", "end": "2025-10-08" },
+      { "start": "2025-11-05", "end": "2025-11-12" }
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Nisantasi Chic",
+    "description": "Stylish and trendy apartment in the heart of the city.",
+    "image": "https://i.pinimg.com/736x/8b/b9/f7/8bb9f73bd3643c1948492e690a946765.jpg",
+    "price": "360",
+    "available": [
+      { "start": "2025-10-12", "end": "2025-10-18" },
+      { "start": "2025-11-22", "end": "2025-11-29" }
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Bakirkoy Cozy Flat",
+    "description": "Comfortable flat near the mall and public transport.",
+    "image": "https://www.turizmaktuel.com/image-upload/news/image-1548061900916988263.jpg",
+    "price": "330",
+    "available": [
+      { "start": "2025-09-30", "end": "2025-10-06" },
+      { "start": "2025-11-12", "end": "2025-11-18" }
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Cihangir Artist Loft",
+    "description": "Unique loft space with artistic decor and vibrant surroundings.",
+    "image": "https://nills.com/wp-content/uploads/2025/03/otel-odasi-5-250325-8-768x576.jpg",
+    "price": "380",
+    "available": [
+      { "start": "2025-10-20", "end": "2025-10-27" },
+      { "start": "2025-11-28", "end": "2025-11-30" }
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Sisli Central Apartment",
+    "description": "Modern apartment in the center of Sisli with easy metro access.",
+    "image": "https://avatars.mds.yandex.net/i?id=cfd31c50e58146089088a28565e307856f5749ef-5680269-images-thumbs&n=13",
+    "price": "390",
+    "available": [
+      { "start": "2025-10-01", "end": "2025-10-05" },
+      { "start": "2025-11-10", "end": "2025-11-20" }
+    ]
+  }
+]
